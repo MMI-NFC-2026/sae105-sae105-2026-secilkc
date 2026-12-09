@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le refuge — Les Grands Prés</title>
+  <meta name="description" content="Histoire, équipe et partenaires du refuge animalier Les Grands Prés, à Bavans, créé en 1998.">
+  <link rel="icon" href="medias/icones/heart.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body>
+
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <img src="medias/icones/heart.svg" alt="" width="24" height="24">
+      Les Grands Prés
+    </a>
+
+    <!-- Menu mobile en popover : pas de JavaScript -->
+    <button class="menu-bouton" type="button" popovertarget="navigation">☰ Menu</button>
+    <nav class="navigation" id="navigation" popover aria-label="Menu principal">
+      <ul>
+        <li><a href="animaux.html">Les animaux</a></li>
+        <li><a href="le-refuge.html" aria-current="page">Le refuge</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Fil d'Ariane -->
+    <nav class="fil" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li><span aria-current="page">Le refuge</span></li>
+      </ol>
+    </nav>
+
+    <!-- Présentation + vidéo -->
+    <section class="refuge">
+      <h1>Le refuge</h1>
+      <p class="chapo">Créé en 1998 par une poignée d’habitants, le refuge des Grands Prés accueille chaque année près de 300 animaux abandonnés ou trouvés. Une association de 40 bénévoles et 3 salariés.</p>
+
+      <figure class="video">
+        <video controls preload="none" poster="medias/refuge-video-poster.webp" width="1280" height="720">
+          <source src="medias/refuge-video.mp4" type="video/mp4">
+          <track kind="subtitles" src="medias/refuge-video-fr.vtt" srclang="fr" label="Français">
+          <p>Votre navigateur ne lit pas les vidéos. <a href="medias/refuge-video.mp4">Télécharger la vidéo</a>.</p>
+        </video>
+        <figcaption>Le refuge en vidéo (1&nbsp;min 30)</figcaption>
+      </figure>
+    </section>
+
+    <!-- Histoire -->
+    <section class="histoire">
+      <h2>Notre histoire</h2>
+      <p>Tout a commencé dans une ancienne ferme de Bavans, avec dix enclos montés à la main et un vieux tracteur. Le refuge n’avait alors ni salarié ni subvention&nbsp;: seulement des habitants qui ne supportaient plus de voir des chiens attachés au bord de la route.</p>
+      <p>Aujourd’hui, le refuge compte une chatterie, quarante boxes chauffés et un pré de deux hectares. Il travaille avec quatre cliniques vétérinaires de l’agglomération et ne pratique aucune euthanasie de convenance.</p>
+
+      <figure class="citation">
+        <blockquote>
+          <p>«&nbsp;Un refuge qui marche bien, c’est un refuge qui se vide.&nbsp;»</p>
+        </blockquote>
+        <figcaption>— Jean-Marc Faivre, président</figcaption>
+      </figure>
+    </section>
+
+    <!-- Équipe -->
+    <section class="equipe">
+      <h2>L’équipe</h2>
+      <ul class="equipe__liste">
+        <li>
+          <strong>Jean-Marc Faivre</strong>
+          <span>Président</span>
+        </li>
+        <li>
+          <strong>Amina Haddad</strong>
+          <span>Soigneuse animalière</span>
+        </li>
+        <li>
+          <strong>Lucie Perrin</strong>
+          <span>Responsable des adoptions</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Partenaires -->
+    <section class="partenaires">
+      <h2>Nos partenaires</h2>
+
+      <ul class="partenaires__liste">
+        <li>
+          <img
+            src="medias/logos/logo-clinique-veterinaire-tilleuls.png"
+            alt="Clinique vétérinaire des Tilleuls"
+            loading="lazy"
+          >
+        </li>
+
+        <li>
+          <img
+            src="medias/logos/logo-croquettes-et-cie.png"
+            alt="Croquettes et Cie"
+            loading="lazy"
+          >
+        </li>
+
+        <li>
+          <img
+            src="medias/logos/logo-pharmacie-du-pont.png"
+            alt="Pharmacie du Pont"
+            loading="lazy"
+          >
+        </li>
+
+        <li>
+          <img
+            src="medias/logos/logo-college-des-lumieres.png"
+            alt="Collège des Lumières"
+            loading="lazy"
+          >
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="pied">
+    <a class="logo" href="index.html">
+      <img src="medias/icones/heart.svg" alt="" width="24" height="24">
+      Les Grands Prés
+    </a>
+
+    <address class="pied__adresse">
+      <strong>Refuge animalier</strong><br>
+      2 chemin des Grands Prés, 25550 Bavans<br>
+      Accueil du public mercredi et samedi 14&nbsp;h – 18&nbsp;h · dimanche 10&nbsp;h – 12&nbsp;h
+    </address>
+
+    <ul class="pied__contact">
+      <li><a href="mailto:adoption@refuge-lesgrandspres.fr">adoption@refuge-lesgrandspres.fr</a></li>
+      <li><a href="tel:+33353010022">03 53 01 00 22</a></li>
+    </ul>
+
+    <nav aria-label="Pied de page">
+      <ul class="pied__liens">
+        <li><a href="animaux.html">Les animaux</a></li>
+        <li><a href="le-refuge.html">Le refuge</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+
+    <small>© 2027 Les Grands Prés — association loi 1901</small>
+  </footer>
+
+</body>
+</html>
