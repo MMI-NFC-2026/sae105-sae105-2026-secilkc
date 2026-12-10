@@ -4,19 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Le refuge — Les Grands Prés</title>
-  <meta name="description" content="Histoire, équipe et partenaires du refuge animalier Les Grands Prés, à Bavans, créé en 1998.">
-  <link rel="icon" href="medias/icones/heart.svg" type="image/svg+xml">
+  <meta name="description" content="Depuis 1998, le refuge Les Grands Prés accueille chaque année près de 300 animaux abandonnés ou trouvés à Bavans. Son histoire, son équipe, ses partenaires.">
+  <link rel="icon" href="medias/icones/heart.png" type="image/png">
   <link rel="stylesheet" href="src/css/styles.css">
 </head>
 <body>
 
   <header class="entete">
     <a class="logo" href="index.html">
-      <img src="medias/icones/heart.svg" alt="" width="24" height="24">
+      <img src="medias/icones/heart.png" alt="" width="24" height="24">
       Les Grands Prés
     </a>
 
-    <!-- Menu mobile en popover : pas de JavaScript -->
     <button class="menu-bouton" type="button" popovertarget="navigation">☰ Menu</button>
     <nav class="navigation" id="navigation" popover aria-label="Menu principal">
       <ul>
@@ -30,7 +29,6 @@
 
   <main>
 
-    <!-- Fil d'Ariane -->
     <nav class="fil" aria-label="Fil d’Ariane">
       <ol>
         <li><a href="index.html">Accueil</a></li>
@@ -38,22 +36,19 @@
       </ol>
     </nav>
 
-    <!-- Présentation + vidéo -->
     <section class="refuge">
       <h1>Le refuge</h1>
       <p class="chapo">Créé en 1998 par une poignée d’habitants, le refuge des Grands Prés accueille chaque année près de 300 animaux abandonnés ou trouvés. Une association de 40 bénévoles et 3 salariés.</p>
 
       <figure class="video">
-        <video controls preload="none" poster="medias/refuge-video-poster.webp" width="1280" height="720">
-          <source src="medias/refuge-video.mp4" type="video/mp4">
-          <track kind="subtitles" src="medias/refuge-video-fr.vtt" srclang="fr" label="Français">
-          <p>Votre navigateur ne lit pas les vidéos. <a href="medias/refuge-video.mp4">Télécharger la vidéo</a>.</p>
+        <video controls preload="metadata" width="1280" height="720">
+          <source src="medias/video/video-chats.mp4" type="video/mp4">
+          Votre navigateur ne sait pas lire cette vidéo. <a href="medias/video/video-chats.mp4">Télécharger la vidéo</a>.
         </video>
-        <figcaption>Le refuge en vidéo (1&nbsp;min 30)</figcaption>
+        <figcaption>Une journée au refuge — 1&nbsp;min 45.</figcaption>
       </figure>
     </section>
 
-    <!-- Histoire -->
     <section class="histoire">
       <h2>Notre histoire</h2>
       <p>Tout a commencé dans une ancienne ferme de Bavans, avec dix enclos montés à la main et un vieux tracteur. Le refuge n’avait alors ni salarié ni subvention&nbsp;: seulement des habitants qui ne supportaient plus de voir des chiens attachés au bord de la route.</p>
@@ -67,61 +62,22 @@
       </figure>
     </section>
 
-    <!-- Équipe -->
     <section class="equipe">
       <h2>L’équipe</h2>
       <ul class="equipe__liste">
-        <li>
-          <strong>Jean-Marc Faivre</strong>
-          <span>Président</span>
-        </li>
-        <li>
-          <strong>Amina Haddad</strong>
-          <span>Soigneuse animalière</span>
-        </li>
-        <li>
-          <strong>Lucie Perrin</strong>
-          <span>Responsable des adoptions</span>
-        </li>
+        <li><strong class="equipe__nom">Jean-Marc Faivre</strong> <span class="equipe__role">Président</span></li>
+        <li><strong class="equipe__nom">Amina Haddad</strong> <span class="equipe__role">Soigneuse animalière</span></li>
+        <li><strong class="equipe__nom">Lucie Perrin</strong> <span class="equipe__role">Responsable des adoptions</span></li>
       </ul>
     </section>
 
-    <!-- Partenaires -->
     <section class="partenaires">
       <h2>Nos partenaires</h2>
-
       <ul class="partenaires__liste">
-        <li>
-          <img
-            src="medias/logos/logo-clinique-veterinaire-tilleuls.png"
-            alt="Clinique vétérinaire des Tilleuls"
-            loading="lazy"
-          >
-        </li>
-
-        <li>
-          <img
-            src="medias/logos/logo-croquettes-et-cie.png"
-            alt="Croquettes et Cie"
-            loading="lazy"
-          >
-        </li>
-
-        <li>
-          <img
-            src="medias/logos/logo-pharmacie-du-pont.png"
-            alt="Pharmacie du Pont"
-            loading="lazy"
-          >
-        </li>
-
-        <li>
-          <img
-            src="medias/logos/logo-college-des-lumieres.png"
-            alt="Collège des Lumières"
-            loading="lazy"
-          >
-        </li>
+        <li><img src="medias/logos/logo-clinique-veterinaire-tilleuls.png" width="400" height="267" loading="lazy" alt="Clinique vétérinaire des Tilleuls"></li>
+        <li><img src="medias/logos/logo-croquettes-et-cie.png" width="400" height="267" loading="lazy" alt="Croquettes &amp; Cie"></li>
+        <li><img src="medias/logos/logo-pharmacie-du-pont.png" width="400" height="267" loading="lazy" alt="Pharmacie du Pont"></li>
+        <li><img src="medias/logos/logo-college-des-lumieres.png" width="400" height="267" loading="lazy" alt="Collège des Lumières"></li>
       </ul>
     </section>
 
@@ -129,7 +85,7 @@
 
   <footer class="pied">
     <a class="logo" href="index.html">
-      <img src="medias/icones/heart.svg" alt="" width="24" height="24">
+      <img src="medias/icones/heart.png" alt="" width="24" height="24">
       Les Grands Prés
     </a>
 

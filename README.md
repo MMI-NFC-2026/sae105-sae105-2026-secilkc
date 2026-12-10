@@ -14,5 +14,6 @@
 - **Groupe** : Gr B2
 - **URL du site** :
 - **URL Figma** : https://www.figma.com/design/7ByXVvhaIePFMxM15uEDyp
+- **infomaniack** : Je n'ai toujours pas accès a infomaniack parce que je n'ai toujours pas 18 ans
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.

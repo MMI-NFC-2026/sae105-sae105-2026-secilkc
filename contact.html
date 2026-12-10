@@ -3,20 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>Contact — Les Grands Prés</title>
-  <meta name="description" content="Contactez le refuge Les Grands Prés à Bavans : adoption, famille d’accueil, don ou animal trouvé. Réponse sous 48 heures.">
-  <link rel="icon" href="medias/icones/heart.svg" type="image/svg+xml">
+
+  <meta
+    name="description"
+    content="Contactez le refuge Les Grands Prés à Bavans : adoption, famille d’accueil, don ou animal trouvé. Réponse sous 48 heures."
+  >
+
+  <link rel="icon" href="medias/icones/heart.png" type="image/png">
   <link rel="stylesheet" href="src/css/styles.css">
 </head>
+
 <body>
 
   <header class="entete">
+
     <a class="logo" href="index.html">
-      <img src="medias/icones/heart.svg" alt="" width="24" height="24">
+      <img src="medias/icones/heart.png" alt="" width="24" height="24">
       Les Grands Prés
     </a>
 
-    <!-- Menu mobile en popover : pas de JavaScript -->
     <button class="menu-bouton" type="button" popovertarget="navigation">☰ Menu</button>
     <nav class="navigation" id="navigation" popover aria-label="Menu principal">
       <ul>
@@ -26,11 +33,11 @@
         <li><a href="mentions-legales.html">Mentions légales</a></li>
       </ul>
     </nav>
+
   </header>
 
   <main>
 
-    <!-- Fil d'Ariane -->
     <nav class="fil" aria-label="Fil d’Ariane">
       <ol>
         <li><a href="index.html">Accueil</a></li>
@@ -38,29 +45,57 @@
       </ol>
     </nav>
 
-    <!-- Formulaire -->
     <section class="contact">
-      <h1>Contact</h1>
-      <p class="chapo">Une question sur un animal, une adoption, un don&nbsp;? Écrivez-nous&nbsp;: nous répondons sous 48 heures. Pour un animal trouvé, appelez-nous directement.</p>
 
-      <!-- Site statique : le formulaire est envoyé à un service tiers (ex. Formspree).
-           Remplace VOTRE_ID par l'identifiant donné par le service. -->
-      <form class="formulaire" action="https://formspree.io/f/VOTRE_ID" method="post">
+      <h1>Contact</h1>
+
+      <p class="chapo">
+        Une question sur un animal, une adoption, un don&nbsp;?
+        Écrivez-nous&nbsp;: nous répondons sous 48 heures.
+        Pour un animal trouvé, appelez-nous directement.
+      </p>
+
+      <!-- Remplace VOTRE_ID par l'identifiant donné par Formspree -->
+      <form
+        class="formulaire"
+        action="https://formspree.io/f/VOTRE_ID"
+        method="post"
+      >
 
         <div class="champ">
           <label for="nom">Nom</label>
-          <input type="text" id="nom" name="nom" autocomplete="name" required>
+          <input
+            type="text"
+            id="nom"
+            name="nom"
+            autocomplete="name"
+            required
+          >
         </div>
 
         <div class="champ">
           <label for="courriel">Courriel</label>
-          <input type="email" id="courriel" name="courriel" autocomplete="email" aria-describedby="aide-courriel" required>
-          <p class="champ__aide" id="aide-courriel">Pour vous répondre — jamais transmis.</p>
+          <input
+            type="email"
+            id="courriel"
+            name="email"
+            autocomplete="email"
+            aria-describedby="aide-courriel"
+            required
+          >
+          <p class="champ__aide" id="aide-courriel">
+            Pour vous répondre — jamais transmis.
+          </p>
         </div>
 
         <div class="champ">
           <label for="telephone">Téléphone (facultatif)</label>
-          <input type="tel" id="telephone" name="telephone" autocomplete="tel">
+          <input
+            type="tel"
+            id="telephone"
+            name="telephone"
+            autocomplete="tel"
+          >
         </div>
 
         <div class="champ">
@@ -77,21 +112,37 @@
 
         <div class="champ">
           <label for="message">Message</label>
-          <textarea id="message" name="message" rows="6" required></textarea>
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            required
+          ></textarea>
         </div>
 
         <div class="consentement">
-          <input type="checkbox" id="consentement" name="consentement" required>
-          <label for="consentement">J’accepte que mes données servent uniquement à traiter ma demande.</label>
+          <input
+            type="checkbox"
+            id="consentement"
+            name="consentement"
+            value="oui"
+            required
+          >
+          <label for="consentement">
+            J’accepte que mes données servent uniquement à traiter ma demande.
+          </label>
         </div>
 
         <button class="btn" type="submit">Envoyer le message</button>
+
       </form>
+
     </section>
 
-    <!-- Coordonnées -->
     <section class="trouver">
+
       <h2>Nous trouver</h2>
+
       <ul class="coordonnees">
         <li>2 chemin des Grands Prés, 25550 Bavans</li>
         <li>Accueil du public mercredi et samedi 14&nbsp;h – 18&nbsp;h · dimanche 10&nbsp;h – 12&nbsp;h</li>
@@ -99,15 +150,23 @@
         <li><a href="tel:+33353010022">03 53 01 00 22</a></li>
       </ul>
 
-      <img class="plan" src="medias/plan-acces.webp" width="600" height="385" loading="lazy"
-           alt="L’entrée du refuge : un grand portail grillagé, un panneau d’accueil à gauche et un bâtiment bas au fond.">
+      <figure class="plan-acces">
+        <img src="medias/images/plan-acces.png" width="800" height="533" loading="lazy"
+             alt="Carte de Bavans : le refuge se trouve au 2 chemin des Grands Prés.">
+        <figcaption>
+          Retrouvez-nous au 2 chemin des Grands Prés, 25550 Bavans.
+          Carte&nbsp;: © contributeurs d’<a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.
+        </figcaption>
+      </figure>
+
     </section>
 
   </main>
 
   <footer class="pied">
+
     <a class="logo" href="index.html">
-      <img src="medias/icones/heart.svg" alt="" width="24" height="24">
+      <img src="medias/icones/heart.png" alt="" width="24" height="24">
       Les Grands Prés
     </a>
 
@@ -132,6 +191,7 @@
     </nav>
 
     <small>© 2027 Les Grands Prés — association loi 1901</small>
+
   </footer>
 
 </body>
