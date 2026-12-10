@@ -1,4 +1,3 @@
-// Menu mobile : le bouton ouvre / ferme la navigation.
 const bouton = document.querySelector('.menu-bouton');
 const nav = document.querySelector('#navigation');
 

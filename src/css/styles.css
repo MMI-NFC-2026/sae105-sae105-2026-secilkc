@@ -24,13 +24,11 @@
 }
 
 :root {
-  /* les 4 variables du kit Figma */
   --texte: #1c1b19;
   --accent: #8e1b1b;
   --doux: #57534c;
   --fond: #f8f6f1;
 
-  /* couleurs relevées sur la maquette */
   --fond-alt: #ece8df;
   --accent-clair: #f0dcd6;
   --trait: #d6d0c4;
@@ -38,11 +36,10 @@
   --serif: "Newsreader", Georgia, serif;
   --sans: "Libre Franklin", system-ui, sans-serif;
 
-  --marge: 1.5rem;     /* 24 px, comme la maquette */
+  --marge: 1.5rem;
   --rayon: 2px;
   --duree: 0.2s;
 
-  /* marge latérale : 24 px, ou plus sur grand écran (contenu centré à 72rem) */
   --cote: max(1.5rem, calc((100% - 72rem) / 2));
 }
 
@@ -55,6 +52,7 @@ body {
   background: var(--fond);
   color: var(--texte);
   font: 400 1.125rem/1.55 var(--sans);
+  hyphens: auto;
 }
 
 img {
@@ -77,6 +75,10 @@ h1, h2, h3 {
   text-wrap: balance;
 }
 
+h1, h2, h3, blockquote p, .etiquette, .btn {
+  hyphens: manual;
+}
+
 h1, h2 {
   font-family: var(--serif);
   font-weight: 800;
@@ -94,7 +96,6 @@ a {
   outline: 3px solid var(--accent);
   outline-offset: 3px;
 }
-
 
 .entete {
   position: sticky;
@@ -201,6 +202,8 @@ main p {
 }
 
 .fil a {
+  display: inline-block;
+  padding-block: 0.8rem;
   color: var(--doux);
 }
 
@@ -280,6 +283,7 @@ main p {
 }
 
 .carte {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
@@ -288,6 +292,11 @@ main p {
   background: var(--fond);
   border: 1px solid var(--trait);
   border-radius: var(--rayon);
+}
+
+.carte:focus-within {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .carte__visuel {
@@ -312,9 +321,19 @@ main p {
   text-decoration: none;
 }
 
+.carte__titre a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
 .carte__titre a:hover {
   text-decoration: underline;
   text-underline-offset: 0.2em;
+}
+
+.carte__titre a:focus-visible {
+  outline: none;
 }
 
 .carte__texte {
@@ -437,21 +456,21 @@ main p {
   height: 1.5rem;
 }
 
+.pied__contact a,
+.pied__liens a {
+  display: block;
+  padding-block: 0.5rem;
+}
+
 .pied nav {
   padding-top: 1.5rem;
   border-top: 1px solid rgb(248 246 241 / 0.2);
-}
-
-.pied__liens a {
-  display: block;
-  padding-block: 0.375rem;
 }
 
 .pied small {
   font-size: 0.875rem;
   color: var(--accent-clair);
 }
-
 
 .accroche {
   padding-block: 2.5rem 4rem;
@@ -534,7 +553,6 @@ main > .accroche ~ .animaux {
   font-weight: 700;
   color: var(--accent-clair);
 }
-
 
 .animaux__liste {
   display: flex;
@@ -709,7 +727,6 @@ main > .accroche ~ .animaux {
   border-radius: var(--rayon);
 }
 
-/* logos des partenaires (images) */
 .partenaires__liste img {
   width: 100%;
   height: 4rem;
@@ -818,7 +835,6 @@ main > .erreur {
 }
 
 @media (min-width: 48rem) {
-
   .menu-bouton {
     display: none;
   }
