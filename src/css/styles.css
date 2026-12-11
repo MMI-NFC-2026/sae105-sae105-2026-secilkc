@@ -944,9 +944,7 @@ main > .erreur {
   }
 }
 
-/* ===== Photos agrandies (R112) — fiches Gaïa et Hector ===== */
 
-/* Le bouton que le JS pose autour de chaque photo */
 .photo-bouton {
   display: block;
   width: 100%;
@@ -956,7 +954,6 @@ main > .erreur {
   cursor: zoom-in;
 }
 
-/* La boîte de dialogue couvre tout l'écran */
 .agrandi {
   width: 100%;
   height: 100%;
@@ -969,7 +966,6 @@ main > .erreur {
   color: var(--fond);
 }
 
-/* display: flex seulement à l'ouverture, sinon la boîte reste visible fermée */
 .agrandi[open] {
   display: flex;
   flex-direction: column;
@@ -1039,17 +1035,14 @@ main > .erreur {
   right: 0.5rem;
 }
 
-/* Anneau de focus clair sur fond sombre */
 .agrandi :focus-visible {
   outline-color: var(--fond);
 }
 
-/* Sans cette règle, display: flex écraserait l'attribut hidden */
 .agrandi [hidden] {
   display: none;
 }
 
-/* La page derrière ne défile plus tant que la photo est ouverte */
 body:has(.agrandi[open]) {
   overflow: hidden;
 }

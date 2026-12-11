@@ -12,7 +12,7 @@
 
 - **Nom** : Seçil AKCA
 - **Groupe** : Gr B2
-- **URL du site** :
+- **URL du site** : https://lucent-bublanina-fc400a.netlify.app
 - **URL Figma** : https://www.figma.com/design/7ByXVvhaIePFMxM15uEDyp
 - **infomaniack** : Je n'ai toujours pas accès a infomaniack parce que je n'ai toujours pas 18 ans
 
