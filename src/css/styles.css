@@ -943,3 +943,119 @@ main > .erreur {
     transform: none;
   }
 }
+
+/* ===== Photos agrandies (R112) — fiches Gaïa et Hector ===== */
+
+/* Le bouton que le JS pose autour de chaque photo */
+.photo-bouton {
+  display: block;
+  width: 100%;
+  padding: 0;
+  background: none;
+  border: 0;
+  cursor: zoom-in;
+}
+
+/* La boîte de dialogue couvre tout l'écran */
+.agrandi {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--texte);
+  color: var(--fond);
+}
+
+/* display: flex seulement à l'ouverture, sinon la boîte reste visible fermée */
+.agrandi[open] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 4rem var(--marge) 1.5rem;
+}
+
+.agrandi__figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 0;
+}
+
+.agrandi__image {
+  width: auto;
+  max-width: 100%;
+  max-height: 70vh;
+  max-height: 70dvh;
+  object-fit: contain;
+  border-radius: var(--rayon);
+}
+
+.agrandi__legende {
+  max-width: 42rem;
+  text-align: center;
+}
+
+.agrandi__commandes {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.agrandi__compteur {
+  font-size: 0.875rem;
+}
+
+.agrandi__bouton {
+  min-width: 3rem;
+  min-height: 3rem;
+  padding: 0 1rem;
+  font: inherit;
+  font-weight: 700;
+  color: var(--texte);
+  background: var(--fond);
+  border: 2px solid var(--fond);
+  border-radius: var(--rayon);
+  cursor: pointer;
+  transition: background-color var(--duree) ease, transform var(--duree) ease;
+}
+
+.agrandi__bouton:hover {
+  background: var(--accent-clair);
+}
+
+.agrandi__bouton:active {
+  transform: scale(0.97);
+}
+
+.agrandi__fermer {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+}
+
+/* Anneau de focus clair sur fond sombre */
+.agrandi :focus-visible {
+  outline-color: var(--fond);
+}
+
+/* Sans cette règle, display: flex écraserait l'attribut hidden */
+.agrandi [hidden] {
+  display: none;
+}
+
+/* La page derrière ne défile plus tant que la photo est ouverte */
+body:has(.agrandi[open]) {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .agrandi__bouton:active {
+    transform: none;
+  }
+}

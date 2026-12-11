@@ -1,10 +1,3 @@
-/*
- * Agrandissement des photos des fiches animaux (R112)
- * Pages où cette interaction est visible :
- *   /gaia.html
- *   /hector.html
- */
-
 const photos = document.querySelectorAll(".fiche__photo img, .galerie__liste img");
 
 if (photos.length > 0) {
