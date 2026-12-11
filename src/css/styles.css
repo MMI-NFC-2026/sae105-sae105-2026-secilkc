@@ -47,6 +47,10 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-padding-top: 5rem;
+}
+
 body {
   margin: 0;
   background: var(--fond);
@@ -640,6 +644,12 @@ main > .accroche ~ .animaux {
 
 .foyer h2 {
   font-size: 1.5rem;
+}
+
+main > .parrainage {
+  margin-block: 1.25rem;
+  padding-block: 2.5rem;
+  background: var(--fond-alt);
 }
 
 .galerie__liste {
